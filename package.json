@@ -25,6 +25,15 @@
     "README.md",
     "LICENSE"
   ],
+  "author": "Salman Shaikh (https://github.com/salm914)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/salm914/react-debounce-throttle-hooks.git"
+  },
+  "homepage": "https://github.com/salm914/react-debounce-throttle-hooks#readme",
+  "bugs": {
+    "url": "https://github.com/salm914/react-debounce-throttle-hooks/issues"
+  },
   "sideEffects": false,
   "keywords": [
     "react",

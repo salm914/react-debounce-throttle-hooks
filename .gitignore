@@ -1,0 +1,25 @@
+# Dependencies
+node_modules
+
+# Build output (created by `npm run build`)
+dist
+
+# Packed tarballs (created by `npm pack`)
+*.tgz
+
+# Test coverage
+coverage
+
+# Logs
+*.log
+npm-debug.log*
+
+# Secrets and local settings
+.env
+.env.*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea
+.vscode
